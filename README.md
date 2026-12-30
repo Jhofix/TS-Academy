@@ -2,4 +2,4 @@
 
 |Assignments|Links|
 |---|---|
-|HTML|[https://github.com/Jhofix/TS-Academy/tree/master/assignments/milestoneProjectHtml](https://github.com/Jhofix/TS-Academy/tree/master/assignments/milestoneProjectHtml)|
+|HTML|[https://jhofix.github.io/TS-Academy/assignments/milestoneProjectHtml](https://jhofix.github.io/TS-Academy/assignments/milestoneProjectHtml)|
