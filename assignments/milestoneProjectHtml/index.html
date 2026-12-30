@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milestone Project - HTML</title>
+    <link rel="icon" type="image/ico" href="https://raw.githubusercontent.com/Jhofix/cv-website/main/images/joshInNative.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: Inter;
+            color: rgb(31, 31, 31);
+            margin: auto 50px;
+        }
+        figure{
+            margin: 10px 0px
+        }
+        figure *{
+            display: inline-block;
+        }
+        hr{
+            border: 1px solid rgb(96, 96, 96);
+        }
+        h1 + p{
+            color: rgb(148, 148, 148);
+        }
+        a{
+            color: rgb(31, 31, 31);
+        }
+        table, td, th{
+            border: 1px solid rgb(96, 96, 96);
+            border-spacing: 1px;
+            border-spacing: 0px;
+        }
+        table *{
+            text-align: left;
+        }
+        td, th{
+            text-align: center;
+            padding: 10px;
+        }
+        button{
+            background-color: rgb(166, 166, 166);
+            color: rgb(255, 255, 255);
+            border: none;
+            padding: 7px 70px;
+        }
+        .details *{
+            width: 300px;
+        }
+        fieldset{
+            border: none;
+            padding-left: 0px;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <header>
+        <figure>
+            <img width="50" height="50" alt="logo" src="https://raw.githubusercontent.com/Jhofix/cv-website/main/images/joshInNative.png">
+            <figcaption>Joshua Dada</figcaption>
+        </figure>
+    </header>
+
+    <main>
+        <section class="explore" id="explore">
+            <hr>
+            <h1>Explore Our Solar System<br>Through Data</h1>
+            <p>Understand the planets not just by name, but by measurable<br>facts. From size and mass to gravity and densityk this page<br>breaks down the solar system in a clear, data-driven way</p>
+            <p><a href="#factsTable">Explore the data</a>&emsp;<a href="#feedback">Contact us</a></p>
+        </section>
+        <section class="media" id="media">
+            <hr>
+            <h2>How Planetary Data Helps Us Understand Space</h2>
+            <p>Planetary science goes beyond images. Comparing <strong>mass, diameter, gravity, and density,</strong><br>we gain insight into how planets form, behave, and interact within the solar system.</p>
+            <video controls width="600px" height="337px" autoplay loop muted poster="https://raw.githubusercontent.com/Jhofix/cv-website/main/images/joshInNative.png">
+                <source type="video/mp4" src="https://raw.githubusercontent.com/Jhofix/TS-Academy/master/assignments/milestoneProjectHtml/media/planetSizeVisualized.mp4">
+            </video>
+            <h2>Visualizing the Differences Between Planets</h2>
+            <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help highlight how vastly different terrestrial planets are from gas giants and ice giants.</p>
+            <figure>
+                <img width="600px" height="337px" alt="Planetary Differences" src="https://raw.githubusercontent.com/Jhofix/TS-Academy/master/assignments/milestoneProjectHtml/media/planetDifferences.png">
+                <br>
+                <figcaption>Visual representation of the Planets</figcaption>
+            </figure>
+        </section>
+        <section class="factsTable" id="factsTable">
+            <hr>
+            <h2>Planetary Facts at a Glance</h2>
+            <p>Below is a comparative table of major planets in our solar system. The data highlights key<br>
+            physical properties used by astronomers and researchers worldwide.</p>
+            <table>
+                <caption> Data about the planets of our solar system (Planetary facts taken from Nasa)</caption>
+                <thead>
+                    <tr> <!-- row1 -->
+                        <th scope="col" colspan="2"></th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Mass (1024kg)</th>
+                        <th scope="col">Diameter (km)</th>
+                        <th scope="col">Density (kg/m3)</th>
+                        <th scope="col">Gravity (m/s2)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr> <!-- row2 -->
+                        <th scope="row" colspan="2" rowspan="4">Terestial Planets</th>
+                        <td>Mecury</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row3 -->
+                        <td>Venus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row4 -->
+                        <td>Earth</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row5 -->
+                        <td>Mars</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row6 -->
+                        <th scope="row" rowspan="4">Jovian Planets</th>
+                        <th scope="row" rowspan="2">Gas Giants</th>
+                        <td>Jupiter</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row7 -->
+                        <td>Saturn</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row8 -->
+                        <th scope="row" rowspan="2">Ice Giants</th>
+                        <td>Uranus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row9 -->
+                        <td>Neptune</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr> <!-- row10 -->
+                        <th scope="row" colspan="2">Dwarf Planets</th>
+                        <td>Pluto</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="feedback" id="feedback">
+            <hr>
+            <h2>Have Questions About Planetary Science?</h2>
+            <p>Interested in learning more about space, astronomy, or how planetary data is collected and analyzed?<br>
+            Reach out and we'll get back to you.</p>
+            <form action="/submit" method="post">
+                <fieldset class="details">
+                    <label for="name">Full Name*</label>
+                    <br>
+                    <input type="text" id="name" name="name" minlength="10" maxlength="20" placeholder="Full name" required>
+                    <br><br>
+                    <label for="email">Email*</label>
+                    <br>
+                    <input type="email" id="email" name="email" placeholder="example@example.com" required>
+                    <br><br>
+                    <label for="city">City*</label>
+                    <br>
+                    <select width="300" id="city" name="city" required>
+                        <option value="" selected disabled hidden>Choose city</option>
+                        <option value="challenge">Challenge</option>
+                        <option value="ojoo">Ojoo</option>
+                        <option value="molete">Molete</option>
+                        <option value="moniya">Moniya</option>
+                        <option value="mokola">Mokola</option>
+                        <option value="soka">Soka</option>
+                        <option value="apete">Apete</option>
+                        <option value="gbagi">Gbagi</option>
+                        <option value="ogunpa">Ogunpa</option>
+                        <option value="dugbe">Dugbe</option>
+                    </select>
+                    <br><br>
+                    <label for="number">Phone Number*</label>
+                    <br>
+                    <input type="tel" id="number" name="number" maxlength="11" placeholder="Please enter a valid phone number" required>
+                    <br><br>
+                    <label for="message">Message*</label>
+                    <br>
+                    <textarea id="message" name="message" rows="5" required maxlength=100 placeholder="Enter your message"></textarea>
+                </fieldset>
+                <fieldset>
+                    <label for="contactMethod">How should we contact you?</label>
+                    <br>
+                    <input type="radio" id="contactMethod" name="contacMethod" required>
+                    <label>Phone &emsp;</label>
+                    <input type="radio" id="contactMethod" name="contacMethod" required>
+                    <label>Email</label>
+                    <label>Phone &emsp;</label>
+                    <input type="radio" id="contactMethod" name="contacMethod" required>
+                    <label>Both</label>
+                    <br><br>
+                    <label for="medium">How did you hear about us?</label>
+                    <br>
+                    <input type="checkbox" id="medium" name="medium" checked required>
+                    <label>Friend &emsp;</label>
+                    <input type="checkbox" id="medium" name="medium" required>
+                    <label>TS Academy</label>
+                    <label>Phone &emsp;</label>
+                    <input type="checkbox" id="medium" name="medium" required>
+                    <label>Others</label>
+                    <br><br>
+                    <button type="submit">Submit</button>
+                </fieldset>
+            </form>
+            <br><br>
+            <h3>About</h3>
+            <ul>
+                <li>Planetary Facts</li>
+                <br>
+                <li>Gallery</li>
+                <br>
+                <li>World Records</li>
+                <br>
+                <li>Guides</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy;2026 Joshua Dada &emsp; Design by Amaka &emsp; All rights reserved<br></p>
+        <p><a href="#">Privacy & Policy</a>&emsp;<a href="#">Terms & Condition</a></p>
+    </footer>
+</body>
+</html>
